@@ -1,0 +1,18 @@
+{
+    "income": 1000,
+    "expenses_static": {
+        "subscription": 100,
+        "parents_help": 100
+    },
+    "expenses_dynamic": {
+        "food" : {"mean": 50, "std": 7},
+        "entertainment": {"mean": 40, "std": 5},
+        "unexpected": {"mean": 50, "std": 15}
+    },
+    "goals": {
+        "goal_1": 2000,
+        "goal_2": 4000,
+        "goal_3": 10000,
+        "goal_4": 15000
+    }
+}
